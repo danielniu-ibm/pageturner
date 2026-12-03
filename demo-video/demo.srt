@@ -1,0 +1,53 @@
+1
+00:00:01,200 --> 00:00:07,700
+Pageturner
+A responsive bookstore · React 19 · Vite 8 · Tailwind CSS 4
+
+2
+00:00:13,158 --> 00:00:21,158
+Every cover is drawn in CSS from a single hue value. No image files.
+
+3
+00:00:30,408 --> 00:00:34,108
+One codebase, three layouts
+
+4
+00:00:51,979 --> 00:00:58,479
+Every touch target is at least 40 px
+
+5
+00:01:02,894 --> 00:01:10,894
+Filter by category, sort by price
+
+6
+00:01:15,502 --> 00:01:22,502
+Search by title or author
+
+7
+00:01:24,780 --> 00:01:29,380
+Slide-out cart with live subtotal, shipping and tax
+
+8
+00:01:30,177 --> 00:01:37,677
+Free shipping unlocks at $35
+
+9
+00:01:44,716 --> 00:01:50,216
+Submit an empty form: all 5 field errors appear at once
+
+10
+00:02:00,584 --> 00:02:08,084
+Order confirmed, cart cleared
+
+11
+00:02:12,468 --> 00:02:16,068
+11 unit tests: catalog, cart, checkout rules
+
+12
+00:02:20,480 --> 00:02:32,480
+Playwright runs the full purchase flow on phone, tablet and desktop
+
+13
+00:02:45,515 --> 00:02:59,015
+Pageturner
+Fast, accessible, responsive

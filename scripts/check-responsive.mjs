@@ -80,6 +80,8 @@ for (const s of SIZES) {
     await page.locator("#m-search").fill("holmes");
     await page.locator("#m-search").press("Enter");
     await page.waitForURL(/q=holmes/);
+    // The URL changes before the catalog renders; without this the home page's 5 featured cards get counted.
+    await page.getByRole("heading", { name: "All books" }).waitFor();
     const n = await page.locator("article").count();
     if (n !== 2) problems.push(`mobile: search "holmes" expected 2 results, got ${n}`);
   }
